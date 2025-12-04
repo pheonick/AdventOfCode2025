@@ -1,11 +1,9 @@
 ﻿namespace AdventOfCode2025
 {
-    internal class Day01
+    internal static class Day01
     {
-        public void Solve()
+        public static void Solve()
         {
-            var currentValue = 50;
-
             var inputLines = File.ReadAllLines("./Day01.txt");
 
             var inputValues = inputLines.Select(static x =>
@@ -14,9 +12,11 @@
                 return x[0] == 'L' ? -value : value;
             });
 
+            var currentValue = 50;
 
             var solution1 = 0;
             var solution2 = 0;
+
             foreach (var inputValue in inputValues)
             {
                 var fullDivisions = inputValue / 100;

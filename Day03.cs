@@ -1,8 +1,8 @@
 ﻿namespace AdventOfCode2025
 {
-    internal class Day03
+    internal static class Day03
     {
-        public void Solve()
+        public static void Solve()
         {
             var inputLines = File.ReadAllLines("./Day03.txt");
 
