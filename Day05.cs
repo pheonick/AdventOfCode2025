@@ -1,6 +1,4 @@
-﻿using AdventOfCode2025.Day05Objects;
-
-namespace AdventOfCode2025
+﻿namespace AdventOfCode2025
 {
     internal static class Day05
     {
@@ -88,6 +86,17 @@ namespace AdventOfCode2025
 
             Console.WriteLine($"Solution1: {solution1}");
             Console.WriteLine($"Solution2: {solution2}");
+        }
+
+        private class MinMax(long min, long max)
+        {
+            public long Min { get; set; } = min;
+            public long Max { get; set; } = max;
+
+            public override string ToString()
+            {
+                return $"({Min}, {Max})";
+            }
         }
     }
 }
